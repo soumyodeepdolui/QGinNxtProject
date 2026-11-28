@@ -1,0 +1,76 @@
+{
+  "dashboard": [
+    {
+      "codeUrl": "/page-scripts/dashboard/02.js"
+    }
+  ],
+  "error": [],
+  "index": [
+    {
+      "codeUrl": "/page-scripts/index/02.js"
+    }
+  ],
+  "login": [
+    {
+      "codeUrl": "/page-scripts/login/02.js"
+    }
+  ],
+  "password-reset": [
+    {
+      "codeUrl": "/page-scripts/passwordreset/02.js"
+    }
+  ],
+  "payment-status": [
+    {
+      "src": "https://checkout.razorpay.com/v1/checkout.js"
+    },
+    {
+      "codeUrl": "/page-scripts/payment_status/03.js"
+    }
+  ],
+  "pricing": [
+    {
+      "src": "https://checkout.razorpay.com/v1/checkout.js"
+    },
+    {
+      "codeUrl": "/page-scripts/pricing/03.js"
+    }
+  ],
+  "prompt": [
+    {
+      "codeUrl": "/page-scripts/prompt/02.js"
+    }
+  ],
+  "register": [
+    {
+      "codeUrl": "/page-scripts/register/02.js"
+    }
+  ],
+  "result": [
+    {
+      "src": "https://cdn.quilljs.com/1.3.6/quill.js"
+    },
+    {
+      "src": "https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"
+    },
+    {
+      "codeUrl": "/page-scripts/result/04.js"
+    }
+  ],
+  "result1": [
+    {
+      "src": "https://cdn.quilljs.com/1.3.6/quill.js"
+    },
+    {
+      "src": "https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"
+    },
+    {
+      "codeUrl": "/page-scripts/result1/04.js"
+    }
+  ],
+  "update-profile": [
+    {
+      "codeUrl": "/page-scripts/update_profile/02.js"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden; /* Prevent horizontal scrolling */
+        }
+        .auth-background {
+            background: linear-gradient(to bottom right, #BBEAFF, #EE95FF);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem; /* Equivalent to Flutter's symmetric padding */
+        }
+        .card-container {
+            background-color: white;
+            border-radius: 1.25rem; /* 20px */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem; /* 30px */
+            width: 100%;
+            max-width: 450px; /* Fixed width for larger screens */
+            box-sizing: border-box; /* Ensure padding is included in width */
+            position: relative; /* For back buttons positioning */
+        }
+        .input-field {
+            border-radius: 0.625rem; /* 10px */
+            padding: 0.75rem 1rem; /* 12px vertical, 16px horizontal */
+            background-color: rgb(249 250 251); /* grey-50 */
+            width: 100%;
+            box-sizing: border-box;
+            border: 1px solid #d1d5db; /* Default border color */
+        }
+        .input-field.error {
+            border-color: #ef4444; /* red-500 */
+        }
+        .message-box {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #333;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            z-index: 1000;
+            display: none; /* Hidden by default */
+            font-size: 0.9rem;
+            animation: fadeIn 0.3s ease-out;
+        }
+        .message-box.success {
+            background-color: #22c55e; /* green-500 */
+        }
+        .message-box.error {
+            background-color: #ef4444; /* red-500 */
+        }
+        .fixed-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 999;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateX(-50%) translateY(-20px); }
+            to { opacity: 1; transform: translateX(-50%) translateY(0); }
+        }
+        @keyframes fadeOut {
+            from { opacity: 1; }
+            to { opacity: 0; }
+        }
+    

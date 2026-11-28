@@ -1,0 +1,20 @@
+
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Added consistent gradient */
+            background: linear-gradient(to bottom right, #BBEAFF, #EE95FF);
+            min-height: 100vh; /* Ensures gradient covers full page height */
+        }
+        .animated-element {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.5s ease, transform 0.5s ease;
+        }
+        .animated-element.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .login-link, .user-menu-button {
+            cursor: pointer;
+        }
+    

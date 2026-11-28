@@ -1,0 +1,11 @@
+
+        body {
+            background: linear-gradient(to bottom right, #BBEAFF, #EE95FF);
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh; /* Ensures gradient covers full page height */
+        }
+        /* Simple animation for the featured card */
+        .featured-shadow {
+            box-shadow: 0 0 15px 5px rgba(59, 130, 246, 0.4);
+        }
+    

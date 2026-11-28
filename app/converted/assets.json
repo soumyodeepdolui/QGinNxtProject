@@ -1,0 +1,52 @@
+{
+  "dashboard": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
+    "/page-styles/dashboard.css"
+  ],
+  "error": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+    "/page-styles/error.css"
+  ],
+  "index": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
+    "/page-styles/index.css"
+  ],
+  "login": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+    "/page-styles/login.css"
+  ],
+  "password-reset": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+    "/page-styles/passwordreset.css"
+  ],
+  "payment-status": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
+    "/page-styles/payment_status.css"
+  ],
+  "pricing": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
+    "/page-styles/pricing.css"
+  ],
+  "prompt": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
+    "/page-styles/prompt.css"
+  ],
+  "register": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+    "/page-styles/register.css"
+  ],
+  "result": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+    "https://cdn.quilljs.com/1.3.6/quill.snow.css",
+    "/page-styles/result.css"
+  ],
+  "result1": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+    "https://cdn.quilljs.com/1.3.6/quill.snow.css",
+    "/page-styles/result1.css"
+  ],
+  "update-profile": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
+    "/page-styles/update_profile.css"
+  ]
+}
